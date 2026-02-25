@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book your medical appointment in seconds.">
+  <meta name="theme-color" content="#1DA1F2">
+  <title>Book Appointment - MediBook</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">MediBook</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="specialties.html">Specialties</a>
+    </nav>
+  </header>
+
+  <main class="form-container">
+    <div class="form-wrapper">
+      <h1>Book Your Appointment</h1>
+      <p>Fill in your details to schedule your appointment</p>
+
+      <form id="appointmentForm" novalidate autocomplete="on">
+        <div class="form-group">
+          <label for="fullName">Full Name <span class="required">*</span></label>
+          <input 
+            type="text" 
+            id="fullName" 
+            name="fullName" 
+            placeholder="Enter your full name" 
+            autocomplete="name" 
+            required 
+            aria-required="true"
+            aria-describedby="nameError"
+          >
+          <span class="error-msg" id="nameError" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address <span class="required">*</span></label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="your@email.com" 
+            autocomplete="email" 
+            required 
+            aria-required="true"
+            aria-describedby="emailError"
+          >
+          <span class="error-msg" id="emailError" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="date">Preferred Date <span class="required">*</span></label>
+          <input 
+            type="date" 
+            id="date" 
+            name="date" 
+            required 
+            aria-required="true"
+            aria-describedby="dateError"
+          >
+          <span class="error-msg" id="dateError" role="alert"></span>
+        </div>
+
+        <button type="submit" class="btn-primary">Proceed to Payment</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

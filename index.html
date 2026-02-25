@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional healthcare booking platform. Schedule appointments with top specialists securely and easily.">
+  <meta name="theme-color" content="#1DA1F2">
+  <title>MediBook - Healthcare Booking Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">MediBook</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="specialties.html">Specialties</a>
+    </nav>
+  </header>
+
+  <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1576091160399-112b8d6df41e?w=1200&h=600&fit=crop&q=100');">
+    <div class="hero-overlay"></div>
+    <div class="content hero-content">
+      <h1>Professional Healthcare Booking</h1>
+      <p>Schedule appointments with top specialists. Secure, reliable, and easy.</p>
+      
+      <div class="city-selector-wrapper">
+        <div class="city-selector">
+          <label for="citySelect" class="city-label">
+            <span class="city-icon">📍</span>
+            Select Your City
+          </label>
+          <select id="citySelect" class="city-input" aria-label="Select your city">
+            <option value="">Choose a city...</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Bangalore">Bangalore</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Kolkata">Kolkata</option>
+            <option value="Pune">Pune</option>
+            <option value="Ahmedabad">Ahmedabad</option>
+            <option value="Jaipur">Jaipur</option>
+            <option value="Lucknow">Lucknow</option>
+          </select>
+          <div class="city-selected-display" id="cityDisplay"></div>
+        </div>
+      </div>
+
+      <a href="specialties.html" class="btn-primary" id="exploreBtn">Explore Specialties</a>
+    </div>
+  </section>
+
+  <section class="featured-section">
+    <div class="container">
+      <h2>Why Choose MediBook?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-image">
+            <img src="https://images.unsplash.com/photo-1631217b5f54-bc853f584395?w=400&h=400&fit=crop&q=100" alt="Expert Doctors">
+          </div>
+          <h3>Expert Doctors</h3>
+          <p>Access to highly qualified specialists with years of experience in their fields.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-image">
+            <img src="https://images.unsplash.com/photo-1576091160399-112b8d6df41e?w=400&h=400&fit=crop&q=100" alt="Easy Booking">
+          </div>
+          <h3>Easy Booking</h3>
+          <p>Schedule your appointment in minutes with our simple and secure booking system.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-image">
+            <img src="https://images.unsplash.com/photo-1606811841689-23db3c3298c0?w=400&h=400&fit=crop&q=100" alt="Secure & Safe">
+          </div>
+          <h3>Secure & Safe</h3>
+          <p>Your health information is encrypted and protected with advanced security measures.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
